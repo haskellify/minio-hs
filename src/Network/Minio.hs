@@ -65,7 +65,7 @@ module Network.Minio
     requestSTSCredential,
     setSTSCredential,
     ExpiryTime (..),
-    STSCredentialProvider,
+    STSCredentialProvider (..),
 
     -- * Minio Monad
 
